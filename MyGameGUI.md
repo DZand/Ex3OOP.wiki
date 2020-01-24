@@ -7,7 +7,8 @@ This class responsbole to create the GUI of the game. (paint the graph, fruit an
 5. drawAutoRobots - this functions decide where to put the robot in auto game in the begining of the game. 
    At first he iter on all the fruit in the game and enter them to temperry arraylist.
    If the list is empty he put the robot on random nodes. else he iter on the number of robot, and each time take the 
-  first fruit from the list and put the robot in order the type of the fruit. 
+  first fruit from the list and put the robot in order the type of the fruit. Each robot add to the robot list and in the 
+  end the veraible PaintRobots change to true. that when we enter to the paint functions we will paint the robot too. 
 6. scale - This function is a math Calculating for scale the items we paint. 
 7. getMaxMinNode - The function Calculating Max or Min Node.
 8. chooseScenario
