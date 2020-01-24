@@ -1,5 +1,17 @@
 # MyGameGUI
 This class responsbole to create the GUI of the game. (paint the graph, fruit and robot, init the windows game and more)
 ## Functions
-1. scale - This function is a math Calculating for scale the items we paint. 
-2. getMaxMinNode - The function Calculating Max or Min Node. 
+1. main - a simpel main functions that create new variable from type MyGameGUI and call to the default constructor.
+2. MyGameGUI - default constructor that call to INIT() function.
+3. init - function that initalize the windows of the game.
+4. paint - paint the game including: nodes, edges, fruits.
+5. drawAutoRobots - this functions decide where to put the robot in auto game in the begining of the game. 
+   At first he iter on all the fruit in the game and enter them to temperry arraylist.
+   If the list is empty he put the robot on random nodes. else he iter on the number of robot, and each time take the 
+  first fruit from the list and put the robot in order the type of the fruit. 
+6. scale - This function is a math Calculating for scale the items we paint. 
+7. getMaxMinNode - The function Calculating Max or Min Node.
+8. chooseScenario
+9. calcScore - calculate the score of the game during the game. And paint the score and the move on the screen.
+10. getLevel - get the level of the game.
+ 
