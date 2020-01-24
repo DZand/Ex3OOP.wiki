@@ -10,8 +10,17 @@ This class responsbole to create the GUI of the game. (paint the graph, fruit an
   first fruit from the list and put the robot in order the type of the fruit. Each robot add to the robot list and in the 
   end the veraible PaintRobots change to true. that when we enter to the paint functions we will paint the robot too. 
 6. scale - This function is a math Calculating for scale the items we paint. 
-7. getMaxMinNode - The function Calculating Max or Min Node.
-8. chooseScenario
+7. getMinX, getMaxX, getMinY, getMaxY - The function Calculating Max or Min Node.
+8. chooseScenario - 
 9. calcScore - calculate the score of the game during the game. And paint the score and the move on the screen.
 10. getLevel - get the level of the game.
+11. findFruitEdge-
+12. scale- 
+13. moveRrobot - 
+14. customSleep -
+15. run - 
+16. addManualRobots - 
+17. timer - 
+18. mouseClicked -
+19. nextNode -  
  
