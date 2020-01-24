@@ -1,4 +1,3 @@
-# MyGameGUI
 This class responsbole to create the GUI of the game. (paint the graph, fruit and robot, init the windows game and more)
 ## Functions
 1. main - a simpel main functions that create new variable from type MyGameGUI and call to the default constructor.
